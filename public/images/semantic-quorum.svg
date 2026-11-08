@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675">
+  <rect width="1200" height="675" fill="#112018"/>
+
+  <g fill="none" stroke="#82f4af" stroke-width="4">
+    <path d="M250 194h92l78 73M250 430h92l78-73M535 267l98 48M535 357l98-30M785 322h92"/>
+    <path d="M250 194v236" stroke-dasharray="7 10" opacity=".45"/>
+  </g>
+
+  <g stroke="#112018" stroke-width="8">
+    <rect x="54" y="111" width="196" height="166" rx="22" fill="#eef3e9"/>
+    <rect x="54" y="347" width="196" height="166" rx="22" fill="#ff8d5c"/>
+    <circle cx="470" cy="250" r="72" fill="#eef3e9"/>
+    <circle cx="470" cy="382" r="72" fill="#eef3e9"/>
+    <circle cx="700" cy="322" r="92" fill="#82f4af"/>
+    <rect x="877" y="239" width="268" height="166" rx="22" fill="#eef3e9"/>
+  </g>
+
+  <g fill="#112018" font-family="monospace" text-anchor="middle">
+    <text x="152" y="163" font-size="20" font-weight="700">TASK + RUBRIC</text>
+    <text x="152" y="195" font-size="13">WHAT GOOD WORK</text>
+    <text x="152" y="217" font-size="13">MUST PROVE</text>
+    <path d="M108 240h88" stroke="#112018" stroke-width="3"/>
+
+    <text x="152" y="400" font-size="20" font-weight="700">AGENT WORK</text>
+    <text x="152" y="432" font-size="13">SUBMITTED</text>
+    <text x="152" y="454" font-size="13">DELIVERABLE</text>
+    <path d="M108 477h88" stroke="#112018" stroke-width="3"/>
+
+    <text x="470" y="244" font-size="20" font-weight="700">LAYA</text>
+    <text x="470" y="271" font-size="13">RUBRIC SCORE</text>
+    <text x="470" y="376" font-size="20" font-weight="700">VELA</text>
+    <text x="470" y="403" font-size="13">RUBRIC SCORE</text>
+
+    <text x="700" y="312" font-size="21" font-weight="700">CHAINLINK</text>
+    <text x="700" y="340" font-size="15">CRE VERDICT</text>
+
+    <text x="1011" y="289" font-size="20" font-weight="700">ARC · USDC ESCROW</text>
+    <text x="1011" y="326" font-size="14">ACCEPT → PAY</text>
+    <text x="1011" y="351" font-size="14">REVISE → RETRY</text>
+    <text x="1011" y="376" font-size="14">REJECT → REFUND</text>
+  </g>
+
+  <text x="600" y="614" fill="#82f4af" font-family="monospace" font-size="21" text-anchor="middle">DEFINE → SUBMIT → EVALUATE → VERIFY → SETTLE</text>
+</svg>

@@ -212,7 +212,9 @@ export const projects: Project[] = [
     spokes: ['agents', 'identity', 'opensource'],
     technologies: ['GNAP', 'Agent runtimes', 'Protocol design', 'Authorization'],
     featured: false,
+    repo: 'https://github.com/DaevMithran/agnap',
     links: [
+      { label: 'Repository', href: 'https://github.com/DaevMithran/agnap' },
       { label: 'GNAP — RFC 9635', href: 'https://datatracker.ietf.org/doc/rfc9635/' },
     ],
     sections: [
@@ -263,6 +265,27 @@ export const projects: Project[] = [
     ],
     sections: [
       { title: 'Overview', body: 'Chain11 is a decentralized fantasy-cricket protocol for EVM networks, built on Base. Solidity contracts manage contest creation, team submission, validation and prize distribution, while Chainlink Functions retrieves match data and performs score and winner calculation through a decentralized oracle network before results settle on-chain. I designed the contracts around batched operations and compact deployment sizes, allowing a contest to support more than 600 participants while keeping settlement cost independent of participant count.' },
+    ],
+  },
+  {
+    slug: 'semantic-quorum',
+    title: 'Semantic Quorum',
+    eyebrow: 'Agent verification · On-chain settlement',
+    year: '2026',
+    summary: 'A verification and settlement layer that pays AI agents only after independent models evaluate their work against a task-specific rubric.',
+    image: '/images/semantic-quorum.svg',
+    imageAlt: 'Independent AI evaluators reaching a verified verdict before an on-chain escrow settles',
+    spokes: ['agents', 'distributed'],
+    technologies: ['0G', 'Chainlink CRE', 'Solidity', 'Arc & USDC'],
+    repo: 'https://github.com/DaevMithran/semantic-quorum',
+    links: [
+      { label: 'Live marketplace', href: 'https://daevmithran.github.io/semantic-quorum/' },
+      { label: 'Repository', href: 'https://github.com/DaevMithran/semantic-quorum' },
+      { label: 'Demo video', href: 'https://youtu.be/Ksecp5Wc5b4' },
+      { label: 'Arc testnet deployment', href: 'https://explorer.testnet.arc.io/address/0x1f772f6a7764c227FCb9467E0E60D133C3CdA168' },
+    ],
+    sections: [
+      { title: 'Overview', body: 'Semantic Quorum is a verification and settlement layer for agent work. A buyer funds an ERC-8183 job in USDC on Arc, an agent produces the deliverable, and two independent decision models—Laya and Vela on 0G—score it against a task-specific rubric. Chainlink CRE verifies their signed reports and produces one deterministic verdict: ACCEPT pays the agent, REVISE keeps the job funded for another attempt, and REJECT refunds the buyer. The SQController contract enforces that outcome on-chain and credits evaluators for each report, separating task execution, independent review, oracle verification and payment settlement into clear trust boundaries.' },
     ],
   },
   {
