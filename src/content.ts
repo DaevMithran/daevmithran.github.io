@@ -215,12 +215,13 @@ export const projects: Project[] = [
     repo: 'https://github.com/DaevMithran/agnap',
     links: [
       { label: 'Repository', href: 'https://github.com/DaevMithran/agnap' },
+      { label: 'AGNAP — A Grant, Not a Credential', href: 'https://medium.com/@mithran.daev/agnap-a-grant-not-a-credential-1ef2bc6efe1c' },
       { label: 'GNAP — RFC 9635', href: 'https://datatracker.ietf.org/doc/rfc9635/' },
     ],
     sections: [
       { title: 'The problem', body: 'Agents frequently receive credentials that are broader than the action they should perform. The protocol explores a narrower execution grant: bound to a specific agent, task, resource and runtime boundary.' },
       { title: 'The approach', body: 'AGNAP separates identity from permission and treats authorization as a negotiated, inspectable object. That enables gateways and runtimes to enforce what an agent may do without granting ambient authority.' },
-      { title: 'Public work', body: 'The design is being evaluated through agent gateway and harness integrations and became the foundation of the UbuCon talk “A grant, not a credential.”' },
+      { title: 'Public work', body: 'I presented the protocol at UbuCon in “A Grant, Not a Credential” and published a companion article that explains why autonomous agents need narrow, inspectable grants instead of reusable credentials with broad ambient authority.' },
     ],
   },
   {
@@ -416,7 +417,7 @@ export const timelines: TimelineGroup[] = [
     label: 'Recognition',
     introduction: 'Hackathon builds, awards and public speaking—each connected back to the work itself.',
     items: [
-      { period: '2026', startYear: 2026, endYear: 2027, title: 'UbuCon selected speaker', subtitle: 'A grant, not a credential', detail: 'A talk about limiting what AI agents can do through bounded authorization.', projectSlug: 'agnap' },
+      { period: '2026', startYear: 2026, endYear: 2027, title: 'UbuCon speaker', subtitle: 'A Grant, Not a Credential', detail: 'Presented AGNAP and a bounded-authorization model for limiting what autonomous agents can do.', projectSlug: 'agnap' },
       { period: '2024', startYear: 2024, endYear: 2025, title: 'ETHGlobal Bangkok', subtitle: '1st place — Sign Protocol', detail: 'Best Overall Application for private gated attestations.', projectSlug: 'signxlit' },
       { period: '2024', startYear: 2024, endYear: 2025, title: 'Hackmos', subtitle: 'Two 2nd-place track awards', detail: 'Interchain and MANTRA recognition for FractionXChange.', projectSlug: 'fractionxchange' },
       { period: '2024', startYear: 2024, endYear: 2025, title: 'ETHIndia', subtitle: 'Developer Experience winner', detail: 'Privacy-preserving Aadhaar groups and attestations.', projectSlug: 'anon-aadhaar-groups' },

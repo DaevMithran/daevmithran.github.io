@@ -199,8 +199,8 @@ function HomePage() {
         <span className="section-index">04 / PUBLIC PRACTICE</span>
         <div className="public-grid">
           <article><div className="public-card-top"><span>01</span><PublicIcon type="code" /></div><h3>Open source</h3><p>Specifications, upstream integrations and tools across OpenWallet Foundation, OpenClaw, Cosmos and Polkadot ecosystems.</p><a href={externalLinks.github} target="_blank" rel="noreferrer">Browse GitHub ↗</a></article>
-          <article><div className="public-card-top"><span>02</span><PublicIcon type="speak" /></div><h3>Speaking</h3><p>Selected UbuCon 2026 speaker on bounded authorization for autonomous agents, with more talks to come.</p><Link href="/journey#recognition">See recognition →</Link></article>
-          <article><div className="public-card-top"><span>03</span><PublicIcon type="write" /></div><h3>Writing & advisory</h3><p>Technical articles, authentication and security consulting, interview design and practical engineering challenges.</p><a href={externalLinks.medium} target="_blank" rel="noreferrer">Read on Medium ↗</a></article>
+          <article><div className="public-card-top"><span>02</span><PublicIcon type="speak" /></div><h3>Speaking</h3><p>UbuCon speaker on AGNAP and bounded authorization for autonomous agents.</p><Link href="/journey#recognition">See recognition →</Link></article>
+          <article><div className="public-card-top"><span>03</span><PublicIcon type="write" /></div><h3>Writing & advisory</h3><p>Writing about agent authorization, identity and security, alongside consulting, interview design and practical engineering challenges.</p><a href={externalLinks.medium} target="_blank" rel="noreferrer">Read on Medium ↗</a></article>
         </div>
       </section>
 
