@@ -337,7 +337,7 @@ function ResumesPage() {
     <main className="resumes-page">
       <section className="resumes-intro">
         <span className="section-index">RÉSUMÉS / SPECIALIZED PROFILES</span>
-        <div><h1>Choose the work you’re hiring for.</h1><p>Five focused versions of my experience across AI, authorization, identity, payments and distributed systems.</p></div>
+        <div><h1>Résumés</h1><p>Choose the version most relevant to the work you’re hiring for.</p></div>
       </section>
       <section className="resume-grid" aria-label="Available résumés">
         {resumes.map((resume, index) => (
