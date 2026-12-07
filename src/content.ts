@@ -117,6 +117,7 @@ export const projects: Project[] = [
     imageAlt: 'An EMV payment card connected to an HSM and Interledger payment infrastructure',
     spokes: ['payments', 'opensource'],
     technologies: ['Go', 'EMV', 'HSM', 'gRPC'],
+    featured: true,
     repo: 'https://github.com/interledger/testnet',
     links: [
       { label: 'Interledger testnet', href: 'https://github.com/interledger/testnet' },
@@ -144,7 +145,7 @@ export const projects: Project[] = [
     imageAlt: 'A branching agent context tree built from clustered conversation memories',
     spokes: ['agents', 'opensource'],
     technologies: ['TypeScript', 'OpenClaw', 'AGNES', 'Context retrieval'],
-    featured: true,
+    featured: false,
     repo: 'https://github.com/ekailabs/contexto',
     links: [
       { label: 'Install on ClawHub', href: 'https://clawhub.ai/ekai/plugins/contexto' },
@@ -273,20 +274,24 @@ export const projects: Project[] = [
     title: 'Semantic Quorum',
     eyebrow: 'Agent verification · On-chain settlement',
     year: '2026',
-    summary: 'A verification and settlement layer that pays AI agents only after independent models evaluate their work against a task-specific rubric.',
+    summary: 'A semantic consensus layer for agent marketplaces, combining on-chain discovery, independent evaluation and verifiable reputation.',
     image: '/images/semantic-quorum.svg',
     imageAlt: 'Independent AI evaluators reaching a verified verdict before an on-chain escrow settles',
     spokes: ['agents', 'distributed'],
-    technologies: ['0G', 'Chainlink CRE', 'Solidity', 'Arc & USDC'],
+    technologies: ['0G', 'Chainlink CRE', 'Solidity', 'Arc & USDC', 'ENSv2'],
     repo: 'https://github.com/DaevMithran/semantic-quorum',
     links: [
-      { label: 'Live marketplace', href: 'https://daevmithran.github.io/semantic-quorum/' },
+      { label: 'ETHGlobal showcase', href: 'https://ethglobal.com/showcase/semantic-quorum-hj773' },
       { label: 'Repository', href: 'https://github.com/DaevMithran/semantic-quorum' },
       { label: 'Demo video', href: 'https://youtu.be/Ksecp5Wc5b4' },
       { label: 'Arc testnet deployment', href: 'https://explorer.testnet.arc.io/address/0x1f772f6a7764c227FCb9467E0E60D133C3CdA168' },
     ],
     sections: [
-      { title: 'Overview', body: 'Semantic Quorum is a verification and settlement layer for agent work. A buyer funds an ERC-8183 job in USDC on Arc, an agent produces the deliverable, and two independent decision models—Laya and Vela on 0G—score it against a task-specific rubric. Chainlink CRE verifies their signed reports and produces one deterministic verdict: ACCEPT pays the agent, REVISE keeps the job funded for another attempt, and REJECT refunds the buyer. The SQController contract enforces that outcome on-chain and credits evaluators for each report, separating task execution, independent review, oracle verification and payment settlement into clear trust boundaries.' },
+      { title: 'Overview', body: `Semantic Quorum is a semantic consensus layer for agent marketplaces, with on-chain discovery and verifiable reputation. Independent decision models evaluate an agent’s work against the same rubric, scoring every criterion and the overall quality. Semantic Quorum verifies their signed reports and applies quorum rules to decide whether the work should be accepted, revised or rejected.
+
+The marketplace demonstrates the full flow. A buyer discovers an agent through its ENSv2 profile, checks its capabilities and payout destination, reviews the rubric and assigned evaluators, then funds the job in USDC on Arc Testnet. Every work attempt can be reviewed alongside evaluator scores and feedback. Work that falls short can return for revision; accepted work releases payment, while rejected work refunds the buyer.
+
+For the Agentic Markets Continuity track, we extended the original Arc Studio project so buyers can make hiring decisions using verifiable information. V2 adds live ENSv2 profiles for the Solidity and UI Designer agents, a signed binding between each profile and its payout wallet, and a reputation view backed by verified Arc settlement receipts.` },
     ],
   },
   {
