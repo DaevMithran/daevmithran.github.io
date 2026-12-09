@@ -217,12 +217,13 @@ export const projects: Project[] = [
     links: [
       { label: 'Repository', href: 'https://github.com/DaevMithran/agnap' },
       { label: 'AGNAP — A Grant, Not a Credential', href: 'https://medium.com/@mithran.daev/agnap-a-grant-not-a-credential-1ef2bc6efe1c' },
+      { label: 'WAG — A Token per Agent', href: 'https://medium.com/@mithran.daev/wag-a-token-per-agent-490aa61290d1' },
       { label: 'GNAP — RFC 9635', href: 'https://datatracker.ietf.org/doc/rfc9635/' },
     ],
     sections: [
       { title: 'The problem', body: 'Agents frequently receive credentials that are broader than the action they should perform. The protocol explores a narrower execution grant: bound to a specific agent, task, resource and runtime boundary.' },
       { title: 'The approach', body: 'AGNAP separates identity from permission and treats authorization as a negotiated, inspectable object. That enables gateways and runtimes to enforce what an agent may do without granting ambient authority.' },
-      { title: 'Public work', body: 'I presented the protocol at UbuCon in “A Grant, Not a Credential” and published a companion article that explains why autonomous agents need narrow, inspectable grants instead of reusable credentials with broad ambient authority.' },
+      { title: 'Public work', body: 'I presented the protocol at UbuCon in “A Grant, Not a Credential” and write about practical authorization models for autonomous agents. The accompanying articles cover AGNAP’s narrow, inspectable grants and WAG’s token-per-agent approach.' },
     ],
   },
   {
