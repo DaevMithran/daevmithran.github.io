@@ -296,6 +296,23 @@ For the Agentic Markets Continuity track, we extended the original Arc Studio pr
     ],
   },
   {
+    slug: 'visualastro',
+    title: 'VisualAstro',
+    eyebrow: 'Interactive learning · AI guide',
+    year: '2026',
+    summary: 'A visual Vedic astrology simulator with interactive lessons and an AI guide that supports regional languages.',
+    image: '/images/visualastro.svg',
+    imageAlt: 'An interactive astrology chart connected to lessons and a multilingual AI guide',
+    spokes: ['agents'],
+    technologies: ['AI guide', 'Interactive simulation', 'Multilingual UX', 'Learning platform'],
+    links: [
+      { label: 'Explore VisualAstro', href: 'https://visualastro.in/' },
+    ],
+    sections: [
+      { title: 'Overview', body: 'VisualAstro is a visual learning environment for Vedic astrology that turns charts and planetary relationships into interactive simulations. It combines guided lessons with an AI guide that explains concepts, answers questions and supports regional languages, making a traditionally text-heavy subject easier to explore at a learner’s own pace.' },
+    ],
+  },
+  {
     slug: 'fractionxchange',
     title: 'FractionXChange',
     eyebrow: 'Fractional NFT rental protocol',
@@ -401,12 +418,13 @@ export const timelines: TimelineGroup[] = [
   {
     id: 'experience',
     label: 'Experience',
-    introduction: 'Production engineering across public infrastructure, identity networks and payment systems.',
+    introduction: 'Production engineering across public infrastructure, identity networks, payment systems and satellite security.',
     items: [
       { period: 'Sep 2020 — Sep 2022', startYear: 2020, endYear: 2022, title: 'National Blockchain Project, IIT Kanpur', subtitle: 'Blockchain Engineer', detail: 'Hyperledger identity infrastructure, credential platforms and zero-knowledge cryptography research.', projectSlug: 'national-blockchain-project' },
       { period: 'Sep 2022 — Feb 2026', startYear: 2022, endYear: 2026, title: 'cheqd', subtitle: 'Blockchain Engineer', detail: 'Identity chain development, credential SDKs, payment rails and open-source ecosystem integrations.', projectSlug: 'cheqd-infrastructure' },
       { period: 'Mar — May 2026', startYear: 2026, endYear: 2027, title: 'Ekai Labs', subtitle: 'AI Infrastructure Engineer', detail: 'Agent context engines, framework evaluation, OpenClaw contributions and authentication systems.', projectSlug: 'contexto' },
       { period: 'May — Oct 2026', startYear: 2026, endYear: 2027, title: 'Interledger Foundation', subtitle: 'Golang Engineer', detail: 'EMV payment workflows, HSM-backed cryptography, gRPC services and secure key architecture.', projectSlug: 'interledger-emv-cards' },
+      { period: '2026 — Present', startYear: 2026, endYear: 2027, title: 'VyomIC Space', subtitle: 'Authentication & Security Engineer · Contractor', detail: 'Designed TESLA-based broadcast authentication for NavIC messages transmitted through LEO satellite infrastructure.' },
     ],
   },
   {
