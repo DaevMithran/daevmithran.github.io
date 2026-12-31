@@ -108,6 +108,24 @@ export const projects: Project[] = [
     ],
   },
   {
+    slug: 'vyomic-space',
+    title: 'VyomIC Space',
+    eyebrow: 'Satellite authentication · Secure PNT',
+    year: 'Nov 2026 — Present',
+    summary: 'TESLA-based broadcast authentication for navigation messages transmitted through LEO satellite infrastructure.',
+    image: '/images/vyomic-space.svg',
+    imageAlt: 'A LEO satellite broadcasting authenticated navigation messages to a receiver',
+    spokes: ['identity', 'distributed'],
+    technologies: ['TESLA', 'Broadcast authentication', 'NavIC', 'LEO PNT'],
+    links: [
+      { label: 'VyomIC Space', href: 'https://www.vyomic.space/' },
+      { label: 'VyomIC technology', href: 'https://www.vyomic.space/technology' },
+    ],
+    sections: [
+      { title: 'Overview', body: 'As an Authentication and Security Engineering Consultant at VyomIC Space, I designed TESLA-based broadcast authentication for NavIC messages transmitted through LEO satellite infrastructure. The design enables receivers to verify that navigation data came from an authorized source and was not altered in transit, supporting secure positioning, navigation and timing signals that are resilient to spoofing and tampering.' },
+    ],
+  },
+  {
     slug: 'interledger-emv-cards',
     title: 'EMV card infrastructure',
     eyebrow: 'Payments · Applied cryptography',
@@ -424,7 +442,7 @@ export const timelines: TimelineGroup[] = [
       { period: 'Sep 2022 — Feb 2026', startYear: 2022, endYear: 2026, title: 'cheqd', subtitle: 'Blockchain Engineer', detail: 'Identity chain development, credential SDKs, payment rails and open-source ecosystem integrations.', projectSlug: 'cheqd-infrastructure' },
       { period: 'Mar — May 2026', startYear: 2026, endYear: 2027, title: 'Ekai Labs', subtitle: 'AI Infrastructure Engineer', detail: 'Agent context engines, framework evaluation, OpenClaw contributions and authentication systems.', projectSlug: 'contexto' },
       { period: 'May — Oct 2026', startYear: 2026, endYear: 2027, title: 'Interledger Foundation', subtitle: 'Golang Engineer', detail: 'EMV payment workflows, HSM-backed cryptography, gRPC services and secure key architecture.', projectSlug: 'interledger-emv-cards' },
-      { period: '2026 — Present', startYear: 2026, endYear: 2027, title: 'VyomIC Space', subtitle: 'Authentication & Security Engineer · Contractor', detail: 'Designed TESLA-based broadcast authentication for NavIC messages transmitted through LEO satellite infrastructure.' },
+      { period: 'Nov 2026 — Present', startYear: 2026, endYear: 2027, title: 'VyomIC Space', subtitle: 'Authentication & Security Engineering Consultant', detail: 'Designed TESLA-based broadcast authentication for NavIC messages transmitted through LEO satellite infrastructure.', projectSlug: 'vyomic-space' },
     ],
   },
   {

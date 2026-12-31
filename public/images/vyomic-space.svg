@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" role="img" aria-labelledby="title desc">
+  <title id="title">VyomIC satellite broadcast authentication</title>
+  <desc id="desc">A LEO satellite sends time-linked authenticated navigation messages to a receiver</desc>
+  <rect width="1200" height="680" fill="#13211c"/>
+  <path d="M-40 610Q330 430 645 574T1240 572" fill="none" stroke="#88b8a6" stroke-width="3" opacity=".65"/>
+  <path d="M-20 646Q320 484 638 616T1220 612" fill="none" stroke="#88b8a6" stroke-width="2" opacity=".35"/>
+  <g transform="translate(212 126)">
+    <rect x="116" y="58" width="174" height="118" rx="18" fill="#f5f1e8" stroke="#88b8a6" stroke-width="4"/>
+    <rect x="0" y="78" width="104" height="78" fill="#195d49" stroke="#88b8a6" stroke-width="3"/>
+    <rect x="302" y="78" width="104" height="78" fill="#195d49" stroke="#88b8a6" stroke-width="3"/>
+    <path d="M104 117H116M290 117H302M203 58V15" stroke="#88b8a6" stroke-width="5"/>
+    <circle cx="203" cy="12" r="10" fill="#e8b39e"/>
+    <circle cx="203" cy="117" r="34" fill="#13211c"/>
+    <path d="M203 94v46M180 117h46" stroke="#e8b39e" stroke-width="4"/>
+  </g>
+  <g fill="none" stroke="#e8b39e" stroke-width="4" stroke-dasharray="9 11" opacity=".88">
+    <path d="M420 320Q548 390 650 442"/><path d="M484 282Q650 330 818 440"/>
+  </g>
+  <g transform="translate(650 345)">
+    <rect width="350" height="154" rx="22" fill="#f5f1e8" stroke="#88b8a6" stroke-width="4"/>
+    <text x="30" y="42" fill="#195d49" font-family="ui-monospace, monospace" font-size="15" letter-spacing="3">AUTHENTICATED BROADCAST</text>
+    <g transform="translate(30 68)">
+      <rect width="74" height="48" rx="8" fill="#13211c"/><rect x="92" width="74" height="48" rx="8" fill="#13211c"/><rect x="184" width="74" height="48" rx="8" fill="#13211c"/>
+      <path d="M74 24H92M166 24H184" stroke="#e8b39e" stroke-width="3"/>
+      <text x="37" y="30" fill="#f5f1e8" font-family="ui-monospace, monospace" font-size="13" text-anchor="middle">M₁</text>
+      <text x="129" y="30" fill="#f5f1e8" font-family="ui-monospace, monospace" font-size="13" text-anchor="middle">M₂</text>
+      <text x="221" y="30" fill="#f5f1e8" font-family="ui-monospace, monospace" font-size="13" text-anchor="middle">K₁</text>
+    </g>
+  </g>
+  <g transform="translate(915 520)" fill="none" stroke="#88b8a6" stroke-width="4">
+    <path d="M0 62h118M22 62V16h74v46M38 16V0h42v16"/>
+    <circle cx="59" cy="39" r="9" fill="#e8b39e" stroke="none"/>
+  </g>
+  <text x="70" y="620" fill="#f5f1e8" font-family="ui-monospace, monospace" font-size="21" letter-spacing="5">TESLA · TIME-LINKED SIGNAL AUTHENTICATION</text>
+</svg>
